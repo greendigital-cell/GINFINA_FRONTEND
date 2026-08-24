@@ -1,0 +1,64 @@
+{
+  "Home": [
+    "GIN-UI-003",
+    "GIN-UI-004"
+  ],
+  "Projects": [
+    "GIN-UI-005",
+    "GIN-UI-006",
+    "GIN-UI-007"
+  ],
+  "Engineering Work": [
+    "GIN-UI-008",
+    "GIN-UI-009",
+    "GIN-UI-010",
+    "GIN-UI-011",
+    "GIN-UI-012"
+  ],
+  "Inputs & Deliverables": [
+    "GIN-UI-013",
+    "GIN-UI-014",
+    "GIN-UI-015",
+    "GIN-UI-016"
+  ],
+  "Documents & Reviews": [
+    "GIN-UI-017",
+    "GIN-UI-018",
+    "GIN-UI-019",
+    "GIN-UI-020",
+    "GIN-UI-021",
+    "GIN-UI-022"
+  ],
+  "Approval & Release": [
+    "GIN-UI-023",
+    "GIN-UI-024",
+    "GIN-UI-025"
+  ],
+  "Quantities & Procurement": [
+    "GIN-UI-026",
+    "GIN-UI-027",
+    "GIN-UI-028",
+    "GIN-UI-029"
+  ],
+  "Completion": [
+    "GIN-UI-030",
+    "GIN-UI-031"
+  ],
+  "Governance": [
+    "GIN-UI-032",
+    "GIN-UI-033",
+    "GIN-UI-034",
+    "GIN-UI-035",
+    "GIN-UI-036"
+  ],
+  "Management": [
+    "GIN-UI-037"
+  ],
+  "Administration": [
+    "GIN-UI-002",
+    "GIN-UI-039"
+  ],
+  "AI Assist": [
+    "GIN-UI-038"
+  ]
+}
